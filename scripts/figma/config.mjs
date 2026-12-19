@@ -42,7 +42,7 @@ export const CSS_STATES = { hover: "hover", active: "pressed", disabled: "disabl
 export const COMPARED_STATES = new Set(Object.values(CSS_STATES));
 
 /* Pages whose components are not kern's components. */
-export const PART_PAGES = new Set(["-> Icons", "Consumers"]);
+export const PART_PAGES = new Set(["→ Icons", "Consumers"]);
 
 /* A leading underscore or dot, or a slash (`AppSidebar/NavItem`), marks a part. */
 export const isPrivateComponent = (name) =>
