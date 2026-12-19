@@ -940,14 +940,14 @@
   "components": [
     {
       "name": "BulletItem",
-      "page": "-> BulletItem",
+      "page": "→ BulletItem",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "Button",
-      "page": "-> Button",
+      "page": "→ Button",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -970,7 +970,7 @@
     },
     {
       "name": "Card",
-      "page": "-> Card",
+      "page": "→ Card",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -983,7 +983,7 @@
     },
     {
       "name": "CopyButton",
-      "page": "-> CopyButton",
+      "page": "→ CopyButton",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -996,7 +996,7 @@
     },
     {
       "name": "ExternalLink",
-      "page": "-> ExternalLink",
+      "page": "→ ExternalLink",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1009,7 +1009,7 @@
     },
     {
       "name": "IconButton",
-      "page": "-> IconButton",
+      "page": "→ IconButton",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1027,7 +1027,7 @@
     },
     {
       "name": "IconLink",
-      "page": "-> IconLink",
+      "page": "→ IconLink",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1040,7 +1040,7 @@
     },
     {
       "name": "InlineCode",
-      "page": "-> InlineCode",
+      "page": "→ InlineCode",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1066,7 +1066,7 @@
     },
     {
       "name": "Input",
-      "page": "-> Input",
+      "page": "→ Input",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1084,14 +1084,14 @@
     },
     {
       "name": "Label",
-      "page": "-> Label",
+      "page": "→ Label",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "Logo",
-      "page": "-> Logo",
+      "page": "→ Logo",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1104,7 +1104,7 @@
     },
     {
       "name": "StatusChip",
-      "page": "-> StatusChip",
+      "page": "→ StatusChip",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1130,7 +1130,7 @@
     },
     {
       "name": "Textarea",
-      "page": "-> Textarea",
+      "page": "→ Textarea",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1148,7 +1148,7 @@
     },
     {
       "name": "ToggleChip",
-      "page": "-> ToggleChip",
+      "page": "→ ToggleChip",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1166,7 +1166,7 @@
     },
     {
       "name": "Wordmark",
-      "page": "-> Wordmark",
+      "page": "→ Wordmark",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1184,14 +1184,14 @@
     },
     {
       "name": "BulletList",
-      "page": "-> BulletList",
+      "page": "→ BulletList",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "CalloutCard",
-      "page": "-> CalloutCard",
+      "page": "→ CalloutCard",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1217,7 +1217,7 @@
     },
     {
       "name": "CanvasStage",
-      "page": "-> CanvasStage",
+      "page": "→ CanvasStage",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1230,35 +1230,35 @@
     },
     {
       "name": "ChipGroup",
-      "page": "-> ChipGroup",
+      "page": "→ ChipGroup",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "Colophon",
-      "page": "-> Colophon",
+      "page": "→ Colophon",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "DataTable",
-      "page": "-> DataTable",
+      "page": "→ DataTable",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "EmptyState",
-      "page": "-> EmptyState",
+      "page": "→ EmptyState",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "Field",
-      "page": "-> Field",
+      "page": "→ Field",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1271,7 +1271,7 @@
     },
     {
       "name": "Metric",
-      "page": "-> Metric",
+      "page": "→ Metric",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1289,21 +1289,21 @@
     },
     {
       "name": "ParamSlider",
-      "page": "-> ParamSlider",
+      "page": "→ ParamSlider",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "Section",
-      "page": "-> Section",
+      "page": "→ Section",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "SocialBar",
-      "page": "-> SocialBar",
+      "page": "→ SocialBar",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1316,14 +1316,14 @@
     },
     {
       "name": "StatCard",
-      "page": "-> StatCard",
+      "page": "→ StatCard",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "ToolLink",
-      "page": "-> ToolLink",
+      "page": "→ ToolLink",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1341,7 +1341,7 @@
     },
     {
       "name": "TransportControls",
-      "page": "-> TransportControls",
+      "page": "→ TransportControls",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1354,14 +1354,14 @@
     },
     {
       "name": "ViewHeader",
-      "page": "-> ViewHeader",
+      "page": "→ ViewHeader",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "AppSidebar/NavItem",
-      "page": "-> AppSidebar",
+      "page": "→ AppSidebar",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1374,14 +1374,14 @@
     },
     {
       "name": "AppSidebar",
-      "page": "-> AppSidebar",
+      "page": "→ AppSidebar",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "ToolView",
-      "page": "-> ToolView",
+      "page": "→ ToolView",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1394,21 +1394,21 @@
     },
     {
       "name": "Workbench",
-      "page": "-> Workbench",
+      "page": "→ Workbench",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "AppShell",
-      "page": "-> AppShell",
+      "page": "→ AppShell",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
     },
     {
       "name": "ViewContainer",
-      "page": "-> ViewContainer",
+      "page": "→ ViewContainer",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1426,7 +1426,7 @@
     },
     {
       "name": "ViewportGate",
-      "page": "-> ViewportGate",
+      "page": "→ ViewportGate",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -1439,7 +1439,7 @@
     },
     {
       "name": "ErrorBoundary/Fallback",
-      "page": "-> ErrorBoundary",
+      "page": "→ ErrorBoundary",
       "type": "COMPONENT",
       "inSet": false,
       "props": []
